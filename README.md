@@ -39,6 +39,12 @@ as a reminder for contributors and maintainers.
 - [ ] **Promotional Inserts**
   - Add promotional inserts (flyers, magazine inserts, special distributions)
   - Define clear separation between cards and non-card promotional material
+  
+  ---> when searching for cards, and user opens one and swaps to previous or next, it should show previous and next cards within the search. right now it points to the right card but then when swipe it swipes within the collection where the card is from.
+  
+  ---> maybe bugs in missing cards have to do a check
+  
+  --->some times when opening a card from the set, it opens instead the first card of the set (not able to reproduce when it happens)
 
 ### Medium priority
 - [ ] Improve filtering and sorting in Trade / Collection views
