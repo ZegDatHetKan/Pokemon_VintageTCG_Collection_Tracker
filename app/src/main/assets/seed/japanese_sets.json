@@ -1,0 +1,119 @@
+[
+  {
+    "setId": "jp-base",
+    "name": "Expansion Pack",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 102,
+    "sortOrder": 100,
+    "cardsFile": "jp_exp.json"
+  },
+  {
+    "setId": "jp-jungle",
+    "name": "Pokemon Jungle",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 48,
+    "sortOrder": 101,
+    "cardsFile": "jp_jungle.json"
+  },
+  {
+    "setId": "jp-fossil",
+    "name": "Mystery of the Fossils",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 48,
+    "sortOrder": 102,
+    "cardsFile": "jp_fossil.json"
+  },
+  {
+    "setId": "jp-rocket",
+    "name": "Team Rocket",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 65,
+    "sortOrder": 103,
+    "cardsFile": "jp_rocketgang.json"
+  },
+  {
+    "setId": "jp-gym1",
+    "name": "Leaders' Stadium",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 96,
+    "sortOrder": 104,
+    "cardsFile": "jp_gym1.json"
+  },
+  {
+    "setId": "jp-gym2",
+    "name": "Challenge from the Darkness",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 98,
+    "sortOrder": 105,
+    "cardsFile": "jp_gym2.json"
+  },
+  {
+    "setId": "jp-neo1",
+    "name": "Gold, Silver, to a New World...",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 96,
+    "sortOrder": 106,
+    "cardsFile": "jp_neo1.json"
+  },
+  {
+    "setId": "jp-neo2",
+    "name": "Crossing the Ruins...",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 96,
+    "sortOrder": 107,
+    "cardsFile": "jp_neo2.json"
+  },
+  {
+    "setId": "jp-neo3",
+    "name": "Awakening Legends",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 57,
+    "sortOrder": 108,
+    "cardsFile": "jp_neo3.json"
+  },
+  {
+    "setId": "jp-neo4",
+    "name": "Darkness, and to Light...",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 101,
+    "sortOrder": 109,
+    "cardsFile": "jp_neo4.json"
+  },
+  {
+    "setId": "jp-vending1",
+    "name": "Vending Machine Series 1",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 36,
+    "sortOrder": 110,
+    "cardsFile": "jp_ven1.json"
+  },
+  {
+    "setId": "jp-vending2",
+    "name": "Vending Machine Series 2",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 36,
+    "sortOrder": 111,
+    "cardsFile": "jp_ven2.json"
+  },
+  {
+    "setId": "jp-vending3",
+    "name": "Vending Machine Series 3",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 53,
+    "sortOrder": 112,
+    "cardsFile": "jp_ven3.json"
+  }
+]

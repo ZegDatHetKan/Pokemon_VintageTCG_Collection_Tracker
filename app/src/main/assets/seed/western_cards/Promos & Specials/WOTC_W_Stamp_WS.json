@@ -1,0 +1,62 @@
+{
+  "setId": "wotc_w_stamp_promos",
+  "setName": "WotC W-Stamp Promos",
+  "setCode": "WS",
+  "setType": "promo_set",
+  "context": {
+    "definition": "W-stamp promos are variants of existing set cards distributed via magazines/events. They are not Black Star Promos.",
+    "modelingRule": "Keep the base set card identity; represent the W stamp as a release/variant.",
+    "stampVocabulary": ["WOTC_W"]
+  },
+  "cards": [
+    {
+      "cardId": "ws-001",
+      "number": "1",
+      "name": "Pikachu (Jungle) [W-stamp]",
+      "type": "Lightning",
+      "promotion": "The Duelist Magazine (September 1999)"
+    },
+    {
+      "cardId": "ws-002",
+      "number": "2",
+      "name": "Kabuto (Fossil) [W-stamp]",
+      "type": "Fighting",
+      "promotion": "Top Deck Magazine (December 1999)"
+    },
+    {
+      "cardId": "ws-003",
+      "number": "3",
+      "name": "Wartortle (Base Set 2) [W-stamp]",
+      "type": "Water",
+      "promotion": "Top Deck Magazine (March 2000)"
+    },
+    {
+      "cardId": "ws-004",
+      "number": "4",
+      "name": "Dark Arbok (Team Rocket) [W-stamp]",
+      "type": "Grass",
+      "promotion": "Hong Kong Pokémon League (February 2001)"
+    },
+    {
+      "cardId": "ws-005",
+      "number": "5",
+      "name": "Dark Charmeleon (Team Rocket) [W-stamp]",
+      "type": "Fire",
+      "promotion": "Kraft Giveaway (Australia)"
+    },
+    {
+      "cardId": "ws-006",
+      "number": "6",
+      "name": "Misty's Psyduck (Gym Heroes) [W-stamp]",
+      "type": "Water",
+      "promotion": "Top Deck Magazine (August 2000)"
+    },
+    {
+      "cardId": "ws-007",
+      "number": "7",
+      "name": "Brock's Vulpix (Gym Challenge) [W-stamp]",
+      "type": "Fire",
+      "promotion": "Top Deck Magazine (March 2001)"
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "setId": "wotc_misc_unnumbered_promos",
+  "setName": "WotC Promos — Miscellaneous",
+  "setCode": "WOTC_MISC",
+  "setType": "promo_set",
+  "context": {
+    "definition": "Standalone set for Wizards-era miscellaneous promos that do not belong to a clean numbered promo set (e.g., not Black Star 1–53, not W-stamp, not Prerelease, etc.).",
+    "displayRule": "Always show Promotion info prominently (these are promos). Also show Year group label (1999/2000/2002) in list and card view.",
+    "numberingRule": "This set uses its own internal numbering/order (1..n). Original set references, stamps, and special print notes are stored per card."
+  },
+  "cards": [
+    {
+      "cardId": "misc-001",
+      "number": "1",
+      "year": 1999,
+      "name": "Pikachu (\"Red Cheek\" variant) [E3 stamp] (Base Set)",
+      "type": "Lightning",
+      "promotion": "E3 Convention (May 1999)",
+      "attributes": {
+        "sourceSet": "Base Set",
+        "stamp": "E3",
+        "printNote": "Red Cheek variant"
+      }
+    },
+    {
+      "cardId": "misc-002",
+      "number": "2",
+      "year": 1999,
+      "name": "Pikachu [PokéTour 1999 stamp] (Base Set)",
+      "type": "Lightning",
+      "promotion": "PokéTour 1999 (Australia)",
+      "attributes": {
+        "sourceSet": "Base Set",
+        "stamp": "POKETOUR_1999",
+        "region": "Australia"
+      }
+    },
+    {
+      "cardId": "misc-003",
+      "number": "3",
+      "year": 1999,
+      "name": "Pikachu (\"Yellow Cheek\" variant) [E3 stamp] (Base Set)",
+      "type": "Lightning",
+      "promotion": "Nintendo Power Magazine (September 1999)",
+      "attributes": {
+        "sourceSet": "Base Set",
+        "stamp": "E3",
+        "printNote": "Yellow Cheek variant"
+      }
+    },
+    {
+      "cardId": "misc-004",
+      "number": "4",
+      "year": 1999,
+      "name": "Meowth [Gold Border] (Jungle)",
+      "type": "Colorless",
+      "promotion": "Fruit by the Foot promotion (December 1999)",
+      "attributes": {
+        "sourceSet": "Jungle",
+        "printNote": "Gold Border"
+      }
+    },
+    {
+      "cardId": "misc-005",
+      "number": "5",
+      "year": 2000,
+      "name": "Pikachu [Jumbo] (Base Set)",
+      "type": "Lightning",
+      "promotion": "Top Deck Magazine (February 2000)",
+      "attributes": {
+        "sourceSet": "Base Set",
+        "format": "Jumbo"
+      }
+    },
+    {
+      "cardId": "misc-006",
+      "number": "6",
+      "year": 2000,
+      "name": "Ancient Mew",
+      "type": "Psychic",
+      "promotion": "Pokémon The Movie 2000 release (1st week only)",
+      "attributes": {
+        "sourceSet": null,
+        "printNote": "Movie promo; first-week distribution"
+      }
+    },
+    {
+      "cardId": "misc-007",
+      "number": "7",
+      "year": 2000,
+      "name": "Articuno, Moltres, and Zapdos [Jumbo]",
+      "type": "Colorless",
+      "promotion": "Warner Bros. Pokémon The Movie 2000 promotion (July 2000)",
+      "attributes": {
+        "sourceSet": null,
+        "format": "Jumbo",
+        "printNote": "Trio jumbo"
+      }
+    },
+    {
+      "cardId": "misc-008",
+      "number": "8",
+      "year": 2002,
+      "name": "Rainbow Energy",
+      "type": "Rainbow E",
+      "promotion": "Pokémon League (January 2002)",
+      "attributes": {
+        "sourceSet": null,
+        "category": "Energy"
+      }
+    },
+    {
+      "cardId": "misc-009",
+      "number": "9",
+      "year": 2002,
+      "name": "Fighting Energy",
+      "type": "Fighting E",
+      "promotion": "Pokémon League (February 2002)",
+      "attributes": {
+        "sourceSet": null,
+        "category": "Energy"
+      }
+    },
+    {
+      "cardId": "misc-010",
+      "number": "10",
+      "year": 2002,
+      "name": "Fire Energy",
+      "type": "Fire E",
+      "promotion": "Pokémon League (March 2002)",
+      "attributes": {
+        "sourceSet": null,
+        "category": "Energy"
+      }
+    },
+    {
+      "cardId": "misc-011",
+      "number": "11",
+      "year": 2002,
+      "name": "Grass Energy",
+      "type": "Grass E",
+      "promotion": "Pokémon League (April 2002)",
+      "attributes": {
+        "sourceSet": null,
+        "category": "Energy"
+      }
+    },
+    {
+      "cardId": "misc-012",
+      "number": "12",
+      "year": 2002,
+      "name": "Hoppip [Japanese Back] (Expedition Base Set)",
+      "type": "Grass",
+      "promotion": "E3 Convention 2002",
+      "attributes": {
+        "sourceSet": "Expedition Base Set",
+        "printNote": "Japanese Back",
+        "stamp": "E3_2002"
+      }
+    },
+    {
+      "cardId": "misc-013",
+      "number": "13",
+      "year": 2002,
+      "name": "Pichu [Japanese Back] (Expedition Base Set)",
+      "type": "Lightning",
+      "promotion": "E3 Convention 2002",
+      "attributes": {
+        "sourceSet": "Expedition Base Set",
+        "printNote": "Japanese Back",
+        "stamp": "E3_2002"
+      }
+    },
+    {
+      "cardId": "misc-014",
+      "number": "14",
+      "year": 2002,
+      "name": "Lightning Energy",
+      "type": "Lightning E",
+      "promotion": "Pokémon League (June 2002)",
+      "attributes": {
+        "sourceSet": null,
+        "category": "Energy"
+      }
+    },
+    {
+      "cardId": "misc-015",
+      "number": "15",
+      "year": 2002,
+      "name": "Psychic Energy",
+      "type": "Psychic E",
+      "promotion": "Pokémon League (July 2002)",
+      "attributes": {
+        "sourceSet": null,
+        "category": "Energy"
+      }
+    },
+    {
+      "cardId": "misc-016",
+      "number": "16",
+      "year": 2002,
+      "name": "Water Energy",
+      "type": "Water E",
+      "promotion": "Pokémon League (August 2002)",
+      "attributes": {
+        "sourceSet": null,
+        "category": "Energy"
+      }
+    },
+    {
+      "cardId": "misc-017",
+      "number": "17",
+      "year": 2002,
+      "name": "Recycle Energy",
+      "type": "Colorless E",
+      "promotion": "Pokémon League (September 2002)",
+      "attributes": {
+        "sourceSet": null,
+        "category": "Energy"
+      }
+    },
+    {
+      "cardId": "misc-018",
+      "number": "18",
+      "year": 2002,
+      "name": "Rapidash [Pokémon Center NY] (Wizards Black Star Promos)",
+      "type": "Fire",
+      "promotion": "New York Pokémon Center (November 2002)",
+      "attributes": {
+        "sourceSet": "Wizards Black Star Promos",
+        "sourcePromoNo": 51,
+        "printNote": "Pokémon Center NY"
+      }
+    },
+    {
+      "cardId": "misc-019",
+      "number": "19",
+      "year": 2002,
+      "name": "Ho-Oh [Pokémon Center NY] (Wizards Black Star Promos)",
+      "type": "Fire",
+      "promotion": "New York Pokémon Center (November 2002)",
+      "attributes": {
+        "sourceSet": "Wizards Black Star Promos",
+        "sourcePromoNo": 52,
+        "printNote": "Pokémon Center NY"
+      }
+    }
+  ]
+}

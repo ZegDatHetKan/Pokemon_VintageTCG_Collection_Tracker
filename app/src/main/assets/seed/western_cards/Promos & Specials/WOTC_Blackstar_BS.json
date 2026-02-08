@@ -1,0 +1,165 @@
+{
+  "setId": "wotc_black_star_promos",
+  "setName": "WotC Black Star Promos",
+  "setCode": "PR",
+  "cards": [
+    {
+      "promoNo": 1,
+      "cardId": "wotc_promo_001",
+      "name": "Pikachu",
+      "type": "Lightning",
+      "promotion": "Pokémon League (July 1999)",
+      "releases": [
+        { "variantNo": 1, "releaseId": "wotc_promo_001_unlimited", "edition": "unlimited", "stamp": null, "notes": null },
+        { "variantNo": 2, "releaseId": "wotc_promo_001_1st_edition", "edition": "1st_edition", "stamp": null, "notes": "Exists with and without 1st Edition" }
+      ]
+    },
+    {
+      "promoNo": 2,
+      "cardId": "wotc_promo_002",
+      "name": "Electabuzz [Pokémon: The First Movie]",
+      "type": "Lightning",
+      "promotion": "Mewtwo Strikes Back theatrical release (November 12, 1999)",
+      "releases": [
+        { "variantNo": 1, "releaseId": "wotc_promo_002_no_stamp", "edition": "unlimited", "stamp": null, "notes": null },
+        { "variantNo": 2, "releaseId": "wotc_promo_002_wb_stamp", "edition": "unlimited", "stamp": "WB", "notes": "WB Kids stamp variant exists" }
+      ]
+    },
+    {
+      "promoNo": 3,
+      "cardId": "wotc_promo_003",
+      "name": "Mewtwo [Pokémon: The First Movie]",
+      "type": "Psychic",
+      "promotion": "Mewtwo Strikes Back theatrical release (November 12, 1999)",
+      "releases": [
+        { "variantNo": 1, "releaseId": "wotc_promo_003_no_stamp", "edition": "unlimited", "stamp": null, "notes": null },
+        { "variantNo": 2, "releaseId": "wotc_promo_003_wb_stamp", "edition": "unlimited", "stamp": "WB", "notes": "WB Kids stamp variant exists" }
+      ]
+    },
+    {
+      "promoNo": 4,
+      "cardId": "wotc_promo_004",
+      "name": "Pikachu [Pokémon: The First Movie]",
+      "type": "Lightning",
+      "promotion": "Mewtwo Strikes Back theatrical release (November 12, 1999)",
+      "releases": [
+        { "variantNo": 1, "releaseId": "wotc_promo_004_no_stamp", "edition": "unlimited", "stamp": null, "notes": null },
+        { "variantNo": 2, "releaseId": "wotc_promo_004_wb_stamp", "edition": "unlimited", "stamp": "WB", "notes": "WB Kids stamp variant exists" }
+      ]
+    },
+    {
+      "promoNo": 5,
+      "cardId": "wotc_promo_005",
+      "name": "Dragonite [Pokémon: The First Movie]",
+      "type": "Colorless",
+      "promotion": "Mewtwo Strikes Back theatrical release (November 12, 1999)",
+      "releases": [
+        { "variantNo": 1, "releaseId": "wotc_promo_005_no_stamp", "edition": "unlimited", "stamp": null, "notes": null },
+        { "variantNo": 2, "releaseId": "wotc_promo_005_wb_stamp", "edition": "unlimited", "stamp": "WB", "notes": "WB Kids stamp variant exists" }
+      ]
+    },
+
+    { "promoNo": 6,  "cardId": "wotc_promo_006", "name": "Arcanine", "type": "Fire", "promotion": "Pokémon League (March 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_006_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 7,  "cardId": "wotc_promo_007", "name": "Jigglypuff", "type": "Colorless", "promotion": "Pokémon: The First Movie Soundtrack (November 9, 1999)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_007_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 8,  "cardId": "wotc_promo_008", "name": "Mew", "type": "Psychic", "promotion": "Pokémon League (January 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_008_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 9,  "cardId": "wotc_promo_009", "name": "Mew", "type": "Psychic", "promotion": "Pokémon League (April 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_009_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 10, "cardId": "wotc_promo_010", "name": "Meowth", "type": "Colorless", "promotion": "Pokémon Trading Card Game (Game Boy) (April 7, 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_010_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 11, "cardId": "wotc_promo_011", "name": "Eevee", "type": "Colorless", "promotion": "Pokémon League (June 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_011_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 12, "cardId": "wotc_promo_012", "name": "Mewtwo", "type": "Psychic", "promotion": "Nintendo Power Magazine (April 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_012_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 13, "cardId": "wotc_promo_013", "name": "Venusaur", "type": "Grass", "promotion": "Pokémon Trading Card Game: Official Nintendo Player's Guide (March 31, 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_013_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 14, "cardId": "wotc_promo_014", "name": "Mewtwo", "type": "Psychic", "promotion": "Mewtwo Strikes Back Home video release (March 21, 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_014_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 15, "cardId": "wotc_promo_015", "name": "Cool Porygon", "type": "Colorless", "promotion": "Pokémon Stadium Nintendo 64 Bundle (April 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_015_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 16, "cardId": "wotc_promo_016", "name": "Computer Error", "type": "Trainer", "promotion": "Pokémon League (May 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_016_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 17, "cardId": "wotc_promo_017", "name": "Dark Persian", "type": "Colorless", "promotion": "Nintendo Power Magazine (August 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_017_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 18, "cardId": "wotc_promo_018", "name": "Team Rocket's Meowth", "type": "Colorless", "promotion": "Pokémon League (August 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_018_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 19, "cardId": "wotc_promo_019", "name": "Sabrina's Abra", "type": "Psychic", "promotion": "Nintendo Power Magazine (October 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_019_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 20, "cardId": "wotc_promo_020", "name": "Psyduck", "type": "Water", "promotion": "Pokémon League (September 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_020_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 21, "cardId": "wotc_promo_021", "name": "Moltres", "type": "Fire", "promotion": "The Power of One theatrical release (July 21, 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_021_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 22, "cardId": "wotc_promo_022", "name": "Articuno", "type": "Water", "promotion": "The Power of One theatrical release (July 21, 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_022_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 23, "cardId": "wotc_promo_023", "name": "Zapdos", "type": "Lightning", "promotion": "The Power of One theatrical release (July 21, 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_023_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 24, "cardId": "wotc_promo_024", "name": "_____'s Pikachu", "type": "Lightning", "promotion": "Pokémon League \"Create-a-Card\" Activity (January 6, 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_024_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 25, "cardId": "wotc_promo_025", "name": "Flying Pikachu", "type": "Lightning", "promotion": "Pokémon League (August 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_025_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 26, "cardId": "wotc_promo_026", "name": "Pikachu", "type": "Lightning", "promotion": "Pokémon League (August 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_026_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 27, "cardId": "wotc_promo_027", "name": "Pikachu", "type": "Lightning", "promotion": "The Power of One Home video release (November 14, 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_027_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 28, "cardId": "wotc_promo_028", "name": "Surfing Pikachu", "type": "Lightning", "promotion": "Pokémon League (August 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_028_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 29, "cardId": "wotc_promo_029", "name": "Marill", "type": "Water", "promotion": "Pokémon League (December 2000)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_029_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 30, "cardId": "wotc_promo_030", "name": "Togepi", "type": "Colorless", "promotion": "Pokémon League (January 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_030_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 31, "cardId": "wotc_promo_031", "name": "Cleffa", "type": "Colorless", "promotion": "Pokémon League (February 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_031_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 32, "cardId": "wotc_promo_032", "name": "Smeargle", "type": "Colorless", "promotion": "Pokémon League (March 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_032_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 33, "cardId": "wotc_promo_033", "name": "Scizor", "type": "Metal", "promotion": "Pokémon League (June 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_033_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 34, "cardId": "wotc_promo_034", "name": "Entei", "type": "Fire", "promotion": "Spell of the Unown: Entei theatrical release (April 6, 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_034_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 35, "cardId": "wotc_promo_035", "name": "Pichu", "type": "Lightning", "promotion": "Pokémon League (April 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_035_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 36, "cardId": "wotc_promo_036", "name": "Igglybuff", "type": "Colorless", "promotion": "Pokémon League (May 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_036_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 37, "cardId": "wotc_promo_037", "name": "Hitmontop", "type": "Fighting", "promotion": "Pokémon League (July 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_037_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 38, "cardId": "wotc_promo_038", "name": "Unown J", "type": "Psychic", "promotion": "Spell of the Unown: Entei Home video release (August 21, 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_038_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 39, "cardId": "wotc_promo_039", "name": "Misdreavus", "type": "Psychic", "promotion": "Pokémon League (September 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_039_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 40, "cardId": "wotc_promo_040", "name": "Pokémon Center", "type": "Trainer", "promotion": "Pokémon Center New York Opening (November 16, 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_040_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 41, "cardId": "wotc_promo_041", "name": "Lucky Stadium", "type": "Trainer", "promotion": "Pokémon Center New York Opening (November 16, 2001)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_041_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 42, "cardId": "wotc_promo_042", "name": "Pokémon Tower", "type": "Trainer", "promotion": "Pokémon League (January 2002)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_042_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 43, "cardId": "wotc_promo_043", "name": "Machamp", "type": "Fighting", "promotion": "Pokémon League (February 2002)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_043_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 44, "cardId": "wotc_promo_044", "name": "Magmar", "type": "Fire", "promotion": "Pokémon League (March 2002)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_044_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 45, "cardId": "wotc_promo_045", "name": "Scyther", "type": "Grass", "promotion": "Pokémon League (April 2002)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_045_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 46, "cardId": "wotc_promo_046", "name": "Electabuzz", "type": "Lightning", "promotion": "Pokémon League (May 2002)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_046_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 47, "cardId": "wotc_promo_047", "name": "Mew", "type": "Psychic", "promotion": "Pokémon League (June 2002)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_047_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 48, "cardId": "wotc_promo_048", "name": "Articuno", "type": "Water", "promotion": "Pokémon League (July 2002)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_048_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 49, "cardId": "wotc_promo_049", "name": "Snorlax", "type": "Colorless", "promotion": "Pokémon League (August 2002)", "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_049_default", "edition": "unlimited", "stamp": null, "notes": null } ] },
+    { "promoNo": 50, "cardId": "wotc_promo_050", "name": "Celebi [Pokémon 4Ever]",
+      "type": "Grass", "promotion": "Celebi: The Voice of the Forest theatrical release (October 11, 2002)",
+      "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_050_default", "edition": "unlimited", "stamp": null, "notes": null } ]
+    },
+{
+    "promoNo": 51,
+    "cardId": "wotc_promo_051",
+    "name": "Rapidash [Pokémon Center NY]",
+    "type": "Fire",
+    "promotion": "Pokémon Center New York (November 2002); Nintendo Power Magazine (November 2002)",
+    "releases": [
+      {
+        "variantNo": 1,
+        "releaseId": "wotc_promo_051_no_stamp",
+        "edition": "unlimited",
+        "stamp": null,
+        "notes": "Unstamped version"
+      },
+      {
+        "variantNo": 2,
+        "releaseId": "wotc_promo_051_pc_stamp",
+        "edition": "unlimited",
+        "stamp": "POKEMON_CENTER",
+        "notes": "Pokémon Center stamp variant"
+      }
+    ]
+},
+{
+    "promoNo": 52,
+    "cardId": "wotc_promo_052",
+    "name": "Ho-Oh [Pokémon Center NY]",
+    "type": "Fire",
+    "promotion": "Pokémon Center New York (November 2002); Nintendo Power Magazine (November 2002)",
+    "releases": [
+      {
+        "variantNo": 1,
+        "releaseId": "wotc_promo_052_no_stamp",
+        "edition": "unlimited",
+        "stamp": null,
+        "notes": "Unstamped version"
+      },
+      {
+        "variantNo": 2,
+        "releaseId": "wotc_promo_052_pc_stamp",
+        "edition": "unlimited",
+        "stamp": "POKEMON_CENTER",
+        "notes": "Pokémon Center stamp variant"
+      }
+    ]
+},
+    {
+      "promoNo": 53,
+      "cardId": "wotc_promo_053",
+      "name": "Suicune [Pokémon 4Ever]",
+      "type": "Water",
+      "promotion": "Celebi: The Voice of the Forest Home video release (March 18, 2003)",
+      "releases": [ { "variantNo": 1, "releaseId": "wotc_promo_053_default", "edition": "unlimited", "stamp": null, "notes": null } ]
+    }
+  ]
+}

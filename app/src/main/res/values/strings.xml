@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pokemon Vintage Tracker</string>
+
+    <!-- Navigation -->
+    <string name="nav_sets">Sets</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home Screen -->
+    <string name="western_sets">Western Sets</string>
+    <string name="japanese_sets">Japanese Sets</string>
+    <string name="no_sets_found">No sets found</string>
+    <string name="pull_to_refresh">Pull to refresh or check your connection</string>
+
+    <!-- Set Detail Screen -->
+    <string name="search_cards">Search cards...</string>
+    <string name="grid_view">Grid view</string>
+    <string name="list_view">List view</string>
+
+    <!-- Card Detail Screen -->
+    <string name="in_collection">In Collection</string>
+    <string name="add_to_collection">Add to Collection</string>
+    <string name="language">Language</string>
+    <string name="edition">Edition</string>
+    <string name="condition">Condition</string>
+    <string name="count">Count</string>
+    <string name="special_variants">Special Variants</string>
+    <string name="shadowless">Shadowless</string>
+    <string name="no_rarity_symbol">No Rarity Symbol</string>
+    <string name="needs_replacement">Needs Replacement</string>
+
+    <!-- Dashboard Screen -->
+    <string name="overview">Overview</string>
+    <string name="by_set">By Set</string>
+    <string name="first_edition">1st Edition</string>
+    <string name="by_language">By Language</string>
+    <string name="replacements">Replacements</string>
+    <string name="total_unique_cards">Total Unique Cards</string>
+    <string name="total_card_count">Total Card Count</string>
+    <string name="no_first_edition_cards">No 1st Edition cards in collection</string>
+    <string name="no_cards_language">No %s cards in collection</string>
+    <string name="no_replacements_needed">No cards need replacement</string>
+
+    <!-- Settings Screen -->
+    <string name="data_export">Data Export</string>
+    <string name="export_to_csv">Export to CSV</string>
+    <string name="export_description">Generate CSV files for sets, cards, and owned cards</string>
+    <string name="share_exported_files">Share Exported Files</string>
+    <string name="share_description">Share the CSV files via other apps</string>
+    <string name="about">About</string>
+    <string name="version">Version 1.0</string>
+    <string name="app_description">Track your vintage Pokemon card collection</string>
+
+    <!-- Conditions -->
+    <string name="condition_mint">Mint</string>
+    <string name="condition_near_mint">Near Mint</string>
+    <string name="condition_light_played">Light Played</string>
+    <string name="condition_moderate_played">Moderate Played</string>
+    <string name="condition_heavy_played">Heavy Played</string>
+    <string name="condition_damaged">Damaged</string>
+
+    <!-- Editions -->
+    <string name="edition_first">1st Edition</string>
+    <string name="edition_unlimited">Unlimited</string>
+    <string name="edition_shadowless">Shadowless</string>
+
+    <!-- Languages -->
+    <string name="lang_english">English</string>
+    <string name="lang_japanese">Japanese</string>
+    <string name="lang_german">German</string>
+    <string name="lang_french">French</string>
+    <string name="lang_italian">Italian</string>
+    <string name="lang_spanish">Spanish</string>
+    <string name="lang_portuguese">Portuguese</string>
+    <string name="lang_dutch">Dutch</string>
+    <string name="lang_korean">Korean</string>
+    <string name="lang_chinese">Chinese</string>
+
+    <!-- Common -->
+    <string name="loading">Loading...</string>
+    <string name="error">Error</string>
+    <string name="back">Back</string>
+    <string name="search">Search</string>
+    <string name="owned">Owned</string>
+    <string name="remove">Remove</string>
+</resources>

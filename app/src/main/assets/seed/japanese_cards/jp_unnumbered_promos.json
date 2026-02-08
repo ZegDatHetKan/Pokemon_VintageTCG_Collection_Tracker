@@ -1,0 +1,1749 @@
+{
+  "source_scope": "User-provided list (1996–2001 releases)",
+  "schema": {
+    "year": "number (string key in years map)",
+    "entries": [
+      {
+        "no": "string|null",
+        "name": "string",
+        "type": "string",
+        "attributes": "string[]",
+        "promotion": "string"
+      }
+    ]
+  },
+  "years": {
+    "1996": [
+      {
+        "no": null,
+        "name": "Pikachu",
+        "type": "Lightning",
+        "attributes": ["Glossy", "Ken Sugimori"],
+        "promotion": "CoroCoro Comic November 1996 issue insert (October 15, 1996)"
+      },
+      {
+        "no": null,
+        "name": "Jigglypuff",
+        "type": "Colorless",
+        "attributes": ["Glossy"],
+        "promotion": "CoroCoro Comic November 1996 issue insert (October 15, 1996)"
+      },
+      {
+        "no": null,
+        "name": "Pikachu",
+        "type": "Lightning",
+        "attributes": ["Non-glossy", "Keiji Kinebuchi"],
+        "promotion": "Easily Understand How to Play Pokémon Cards (November 30, 1996)"
+      },
+      {
+        "no": null,
+        "name": "Jigglypuff",
+        "type": "Colorless",
+        "attributes": ["Non-glossy"],
+        "promotion": "Easily Understand How to Play Pokémon Cards (November 30, 1996)"
+      }
+    ],
+
+    "1997": [
+      {
+        "no": null,
+        "name": "Mew",
+        "type": "Psychic",
+        "attributes": ["Glossy"],
+        "promotion": "CoroCoro Comic February 1997 issue insert (January 15, 1997)"
+      },
+      {
+        "no": null,
+        "name": "Slowpoke",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "Red, Green & Black Playmats insert (May 2, 1997)"
+      },
+      {
+        "no": null,
+        "name": "Mewtwo",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "CoroCoro Comic June 1997 issue insert (May 15, 1997)"
+      },
+      {
+        "no": null,
+        "name": "Mewtwo",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "Pocket Monsters Fan Book insert (May 20, 1997)"
+      },
+      {
+        "no": null,
+        "name": "Super Energy Retrieval",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Pocket Monsters Fan Book insert (May 20, 1997)"
+      },
+      {
+        "no": null,
+        "name": "Electabuzz",
+        "type": "Lightning",
+        "attributes": [],
+        "promotion": "Official Card File insert (June 13, 1997)"
+      },
+      {
+        "no": null,
+        "name": "No.1 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Pokémon Card Game Official Tournament final qualification prize"
+      },
+      {
+        "no": null,
+        "name": "No.2 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Pokémon Card Game Official Tournament final qualification prize"
+      },
+      {
+        "no": null,
+        "name": "No.3 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Pokémon Card Game Official Tournament final qualification prize"
+      },
+      {
+        "no": null,
+        "name": "Pikachu, Jigglypuff, and Clefairy",
+        "type": "Colorless",
+        "attributes": ["Jumbo"],
+        "promotion": "CoroCoro Comic July 1997 issue insert (June 15, 1997)"
+      },
+      {
+        "no": null,
+        "name": "Surfing Pikachu",
+        "type": "Lightning",
+        "attributes": ["Non-glossy"],
+        "promotion": "JR East Pokémon Stamp Rally (August 9-17, 1997)"
+      },
+      {
+        "no": null,
+        "name": "Mew",
+        "type": "Psychic",
+        "attributes": ["Non-glossy"],
+        "promotion": "JR East Pokémon Stamp Rally (August 9-17, 1997)"
+      },
+      {
+        "no": null,
+        "name": "Surfing Pikachu",
+        "type": "Lightning",
+        "attributes": ["Glossy"],
+        "promotion": "CoroCoro Comic September 1997 issue insert (August 15, 1997)"
+      },
+      {
+        "no": null,
+        "name": "Imakuni?",
+        "type": "T",
+        "attributes": ["Glossy"],
+        "promotion": "CoroCoro Comic September 1997 issue insert (August 15, 1997)"
+      },
+      {
+        "no": null,
+        "name": "Articuno",
+        "type": "Water",
+        "attributes": ["Phone card"],
+        "promotion": "Pokémon Card Strategy For Adults Lottery Prize Card (March 30-August 30, 1997)"
+      },
+      {
+        "no": null,
+        "name": "Articuno, Moltres, and Zapdos",
+        "type": "Colorless",
+        "attributes": ["Jumbo"],
+        "promotion": "CoroCoro Comic October 1997 issue insert (September 15, 1997)"
+      },
+      {
+        "no": null,
+        "name": "Arcanine",
+        "type": "Fire",
+        "attributes": [],
+        "promotion": "Toyota campaign (October-December 1997)"
+      },
+      {
+        "no": null,
+        "name": "Pikachu",
+        "type": "Lightning",
+        "attributes": [],
+        "promotion": "Toyota campaign (October-December 1997)"
+      },
+      {
+        "no": null,
+        "name": "Flying Pikachu",
+        "type": "Lightning",
+        "attributes": [],
+        "promotion": "CoroCoro Comic November 1997 issue insert (October 15, 1997)"
+      },
+      {
+        "no": null,
+        "name": "No.1 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Lizardon Mega Battle regional first place prize"
+      },
+      {
+        "no": null,
+        "name": "No.2 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Lizardon Mega Battle regional second place prize"
+      },
+      {
+        "no": null,
+        "name": "No.3 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Lizardon Mega Battle regional third place prize"
+      },
+      {
+        "no": null,
+        "name": "Dark Persian",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Pokémon Card Fan Club Vol. 3 (November 18, 1997)"
+      },
+      {
+        "no": null,
+        "name": "Pikachu",
+        "type": "Lightning",
+        "attributes": [],
+        "promotion": "World Hobby Fair Special Limited Expansion Sheet"
+      },
+      {
+        "no": null,
+        "name": "Mew",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "World Hobby Fair Special Limited Expansion Sheet"
+      },
+      {
+        "no": null,
+        "name": "Mewtwo",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "World Hobby Fair Special Limited Expansion Sheet"
+      },
+      {
+        "no": null,
+        "name": "Cool Porygon",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Nintendo 64 Double Get Campaign (December 10, 1997-January 31, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Hungry Snorlax",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Nintendo 64 Double Get Campaign (December 10, 1997-January 31, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Meowth",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "CoroCoro Comic January 1998 issue insert (December 15, 1997)"
+      },
+      {
+        "no": null,
+        "name": "Computer Error",
+        "type": "T [R]",
+        "attributes": ["Glossy"],
+        "promotion": "CoroCoro Comic January 1998 issue insert (December 15, 1997)"
+      },
+      {
+        "no": null,
+        "name": "Pokémon Illustrator",
+        "type": "Illus",
+        "attributes": [],
+        "promotion": "Pokémon Card Game Illust Artist Contest\nMewtwo's Counterattack Commemoration Illust Artist Contest\nPikachu's Summer Vacation Commemoration Illust Artist Contest"
+      }
+    ],
+
+    "1998": [
+      {
+        "no": null,
+        "name": "Venusaur",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "Trade Please campaign (February 10-July 31, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Charizard",
+        "type": "Fire",
+        "attributes": [],
+        "promotion": "Trade Please campaign (February 10-July 31, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Blastoise",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "Trade Please campaign (February 10-July 31, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Trade Please!",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Trade Please campaign (February 10-July 31, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Brock's Onix",
+        "type": "Fighting",
+        "attributes": [],
+        "promotion": "CoroCoro Comic March 1998 issue insert (February 15, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Misty's Staryu",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "CoroCoro Comic March 1998 issue insert (February 15, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Jynx",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "CoroCoro Comic April 1998 issue insert (March 15, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Cubone",
+        "type": "Fighting",
+        "attributes": [],
+        "promotion": "CoroCoro Comic April 1998 issue insert (March 15, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Farfetch'd",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "CoroCoro Comic April 1998 issue insert (March 15, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Mewtwo Strikes Back",
+        "type": "Psychic",
+        "attributes": ["Jumbo"],
+        "promotion": "CoroCoro Comic May 1998 issue insert (April 15, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Touch Change!",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Garura Parent/Child Tournament participation prize"
+      },
+      {
+        "no": null,
+        "name": "Kangaskhan",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Garura Parent/Child Tournament winner's prize"
+      },
+      {
+        "no": null,
+        "name": "Pikachu's Summer Vacation",
+        "type": "Lightning",
+        "attributes": ["Jumbo"],
+        "promotion": "CoroCoro Comic June 1998 issue insert (May 15, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Touch Change!",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Pokémon Card Fan Club Vol. 5 insert (June 10, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Computer Error",
+        "type": "T [R]",
+        "attributes": ["Non-glossy"],
+        "promotion": "Kamex Mega Battle participation prize"
+      },
+      {
+        "no": null,
+        "name": "No.1 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Kamex Mega Battle regional first place prize"
+      },
+      {
+        "no": null,
+        "name": "No.2 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Kamex Mega Battle regional second place prize"
+      },
+      {
+        "no": null,
+        "name": "No.3 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Kamex Mega Battle regional third place prize"
+      },
+      {
+        "no": null,
+        "name": "Lt. Surge's Electabuzz",
+        "type": "Lightning",
+        "attributes": [],
+        "promotion": "CoroCoro Comic August 1998 issue insert (July 15, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Erika's Dratini",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "CoroCoro Comic August 1998 issue insert (July 15, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Pokémon Plaza",
+        "type": "T [St]",
+        "attributes": ["Jumbo"],
+        "promotion": "CoroCoro Comic October 1998 issue insert (September 15, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Pikachu",
+        "type": "Lightning",
+        "attributes": ["Glossy", "Keiji Kinebuchi"],
+        "promotion": "Gekkan CoroCoro Comic October 1998 issue insert (September 15, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Flying Pikachu",
+        "type": "Lightning",
+        "attributes": [],
+        "promotion": "All Nippon Airlines \"Get in a Jet! Double Chance Campaign\" (November 1-31, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Dragonite",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "All Nippon Airlines \"Get in a Jet! Double Chance Campaign\" (November 1-31, 1998)"
+      },
+      {
+        "no": null,
+        "name": "_____'s Pikachu",
+        "type": "Lightning",
+        "attributes": [],
+        "promotion": "All Card Calendar (November 5, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Diglett",
+        "type": "Fighting",
+        "attributes": [],
+        "promotion": "Easily Understand How to Play Pokémon Cards: Latest Edition (November 13, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Dugtrio",
+        "type": "Fighting",
+        "attributes": [],
+        "promotion": "Easily Understand How to Play Pokémon Cards: Latest Edition (November 13, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Brock's Mankey",
+        "type": "Fighting",
+        "attributes": [],
+        "promotion": "CoroCoro Comic December 1998 issue insert (November 15, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Erika's Bulbasaur",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "CoroCoro Comic December 1998 issue insert (November 15, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Misty's Tentacool",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "CoroCoro Comic December 1998 issue insert (November 15, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Lt. Surge's Jolteon",
+        "type": "Lightning",
+        "attributes": [],
+        "promotion": "CoroCoro Comic December 1998 issue insert (November 15, 1998)"
+      },
+      {
+        "no": null,
+        "name": "Dragonite",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Pokémon Trading Card Game insert"
+      }
+    ],
+
+    "1999": [
+      {
+        "no": null,
+        "name": "Venusaur",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "Pokémon Song Best Collection CD insert (January 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Arcanine",
+        "type": "Fire",
+        "attributes": [],
+        "promotion": "Pokémon Song Best Collection CD insert (January 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Charizard",
+        "type": "Fire",
+        "attributes": [],
+        "promotion": "Pokémon Song Best Collection CD insert (January 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Blastoise",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "Pokémon Song Best Collection CD insert (January 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Mew",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "Pokémon Song Best Collection CD insert (January 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Mewtwo",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "Pokémon Song Best Collection CD insert (January 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Cool Porygon",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Pokémon Song Best Collection CD insert (January 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Hungry Snorlax",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Pokémon Song Best Collection CD insert (January 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Computer Error",
+        "type": "T [R]",
+        "attributes": ["Glossy"],
+        "promotion": "Pokémon Song Best Collection CD insert (January 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Super Energy Retrieval",
+        "type": "T",
+        "attributes": ["Glossy"],
+        "promotion": "Pokémon Song Best Collection CD insert (January 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Pikachu",
+        "type": "Lightning",
+        "attributes": ["English"],
+        "promotion": "Pokémon Song Best Collection CD insert (January 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Tropical Present",
+        "type": "SC",
+        "attributes": ["Postcard"],
+        "promotion": "Pokémon Card Fan Club (January 1999)"
+      },
+      {
+        "no": null,
+        "name": "Magikarp",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "Celadon University Hyper Professor Test certification prize"
+      },
+      {
+        "no": null,
+        "name": "Meowth",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "CoroCoro Comic February 1999 issue insert (January 15, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Venusaur",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "Pokémon Card GB Official Guidebook insert (January 28, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Mewtwo",
+        "type": "Psychic",
+        "attributes": ["English"],
+        "promotion": "Mewtwo Strikes Back VHS insert (February 12, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Blaine's Growlithe",
+        "type": "Fire",
+        "attributes": [],
+        "promotion": "CoroCoro Comic March 1999 issue insert (February 15, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Sabrina's Abra",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "CoroCoro Comic March 1999 issue insert (February 15, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Pikachu",
+        "type": "Lightning",
+        "attributes": ["English w/Gray Star"],
+        "promotion": "Hyper CoroCoro Spring 1999 issue insert (March 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Jigglypuff",
+        "type": "Colorless",
+        "attributes": ["English w/Gray Star"],
+        "promotion": "Hyper CoroCoro Spring 1999 issue insert (March 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Omastar",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "Communication Evolution Campaign"
+      },
+      {
+        "no": null,
+        "name": "Alakazam",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "Communication Evolution Campaign"
+      },
+      {
+        "no": null,
+        "name": "Gengar",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "Communication Evolution Campaign"
+      },
+      {
+        "no": null,
+        "name": "Golem",
+        "type": "Fighting",
+        "attributes": [],
+        "promotion": "Communication Evolution Campaign"
+      },
+      {
+        "no": null,
+        "name": "Machamp",
+        "type": "Fighting",
+        "attributes": [],
+        "promotion": "Communication Evolution Campaign"
+      },
+      {
+        "no": null,
+        "name": "Togepi",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "CoroCoro Comic June 1999 issue insert (May 15, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Pikachu",
+        "type": "Lightning",
+        "attributes": [],
+        "promotion": "Pokémon Card Trainers Vol. 1 insert (May 28, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Mankey",
+        "type": "Fighting",
+        "attributes": [],
+        "promotion": "How I Became a Pokémon Card Vol. 1 insert (May 22, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Bulbasaur",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "CoroCoro Best Photo Contest"
+      },
+      {
+        "no": null,
+        "name": "Gyarados",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "CoroCoro Best Photo Contest"
+      },
+      {
+        "no": null,
+        "name": "Magikarp",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "CoroCoro Best Photo Contest"
+      },
+      {
+        "no": null,
+        "name": "Poliwag",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "CoroCoro Best Photo Contest"
+      },
+      {
+        "no": null,
+        "name": "Pikachu",
+        "type": "Lightning",
+        "attributes": [],
+        "promotion": "CoroCoro Best Photo Contest"
+      },
+      {
+        "no": null,
+        "name": "Koffing",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "64 Mario Stadium Best Photo Contest"
+      },
+      {
+        "no": null,
+        "name": "Charmander",
+        "type": "Fire",
+        "attributes": [],
+        "promotion": "64 Mario Stadium Best Photo Contest"
+      },
+      {
+        "no": null,
+        "name": "Articuno",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "64 Mario Stadium Best Photo Contest"
+      },
+      {
+        "no": null,
+        "name": "Squirtle",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "64 Mario Stadium Best Photo Contest"
+      },
+      {
+        "no": null,
+        "name": "Chansey",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "64 Mario Stadium Best Photo Contest"
+      },
+      {
+        "no": null,
+        "name": "Articuno",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "All Nippon Airlines \"Everyone's Happy Campaign\" phase 1 (June 1-July 31, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Flying Pikachu",
+        "type": "Lightning",
+        "attributes": [],
+        "promotion": "All Nippon Airlines \"Everyone's Happy Campaign\" phase 1 (June 1-July 31, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Marill",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "CoroCoro Comic July 1999 issue insert (June 15, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Pokémon Valley",
+        "type": "T [St]",
+        "attributes": ["Jumbo"],
+        "promotion": "Bessatsu CoroCoro Comic Special August 1999 issue insert (June 30, 1999)"
+      },
+      {
+        "no": null,
+        "name": "No.1 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Tropical Mega Battle regional first place prize"
+      },
+      {
+        "no": null,
+        "name": "No.2 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Tropical Mega Battle regional second place prize"
+      },
+      {
+        "no": null,
+        "name": "No.3 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Tropical Mega Battle regional third place prize"
+      },
+      {
+        "no": null,
+        "name": "No.1 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Secret Super Battle regional first place prize"
+      },
+      {
+        "no": null,
+        "name": "No.2 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Secret Super Battle regional second place prize"
+      },
+      {
+        "no": null,
+        "name": "No.3 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Secret Super Battle regional third place prize"
+      },
+      {
+        "no": null,
+        "name": "Ancient Mew",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "Mirage Pokémon: Lugia's Explosive Birth movie pamphlet"
+      },
+      {
+        "no": null,
+        "name": "Tropical Present",
+        "type": "SC",
+        "attributes": ["Postcard"],
+        "promotion": "Pokémon Card Fan Club (July 1999)"
+      },
+      {
+        "no": null,
+        "name": "Giovanni's Nidoking",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "CoroCoro Comic August 1999 issue insert (July 15, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Koga's Ninja Gym",
+        "type": "T [St]",
+        "attributes": [],
+        "promotion": "CoroCoro Comic August 1999 issue insert (July 15, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Lawrence III",
+        "type": "T",
+        "attributes": ["Jumbo"],
+        "promotion": "CoroCoro Comic August 1999 issue insert (July 15, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Moltres",
+        "type": "Fire",
+        "attributes": [],
+        "promotion": "All Nippon Airlines \"Everyone's Happy Campaign\" phase 2 (August 1-September 30, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Zapdos",
+        "type": "Lightning",
+        "attributes": [],
+        "promotion": "All Nippon Airlines \"Everyone's Happy Campaign\" phase 2 (August 1-September 30, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Moltres",
+        "type": "Fire",
+        "attributes": ["Phone card"],
+        "promotion": "Tropical Mega Battle: Dugtrio Team Battle"
+      },
+      {
+        "no": null,
+        "name": "Articuno",
+        "type": "Water",
+        "attributes": ["Phone card"],
+        "promotion": "Tropical Mega Battle: Dugtrio Team Battle"
+      },
+      {
+        "no": null,
+        "name": "Zapdos",
+        "type": "Lightning",
+        "attributes": ["Phone card"],
+        "promotion": "Tropical Mega Battle: Dugtrio Team Battle"
+      },
+      {
+        "no": null,
+        "name": "Exeggutor",
+        "type": "Grass",
+        "attributes": ["Bilingual", "Non-glossy"],
+        "promotion": "Tropical Mega Battle finals participation prize"
+      },
+      {
+        "no": null,
+        "name": "Tropical Wind",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Tropical Mega Battle finals participation prize"
+      },
+      {
+        "no": null,
+        "name": "Hama-chan's Slowking",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "CoroCoro Comic September 1999 issue insert (August 15, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Misty's Treatment",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Riding on Lapras CD insert (August 21, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Imakuni?",
+        "type": "T",
+        "attributes": ["Non-Glossy"],
+        "promotion": "Tropical Mega Battle Hawaii Games participation prize (August 25, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Psyduck",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "How I Became a Pokémon Card Vol. 2 insert (September 22, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Exeggutor",
+        "type": "Grass",
+        "attributes": ["Bilingual", "Glossy"],
+        "promotion": "Pokémon Card Trainers Vol. 3 insert (October 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Team Rocket's Meowth",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Meowth's Party CD insert (October 27, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Trainer Certification Card",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Grand Party 1999-2000 campaign"
+      },
+      {
+        "no": null,
+        "name": "Murkrow",
+        "type": "Darkness",
+        "attributes": [],
+        "promotion": "Pokémon Card Trainers Vol. 4 insert (December 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Darkness Energy",
+        "type": "Darkness E",
+        "attributes": [],
+        "promotion": "Pokémon Card Trainers Vol. 4 insert (December 1, 1999)"
+      },
+      {
+        "no": null,
+        "name": "Chikorita",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "Premium File"
+      },
+      {
+        "no": null,
+        "name": "Bayleef",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "Premium File"
+      },
+      {
+        "no": null,
+        "name": "Meganium",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "Premium File"
+      },
+      {
+        "no": null,
+        "name": "Cyndaquil",
+        "type": "Fire",
+        "attributes": [],
+        "promotion": "Premium File"
+      },
+      {
+        "no": null,
+        "name": "Quilava",
+        "type": "Fire",
+        "attributes": [],
+        "promotion": "Premium File"
+      },
+      {
+        "no": null,
+        "name": "Typhlosion",
+        "type": "Fire",
+        "attributes": [],
+        "promotion": "Premium File"
+      },
+      {
+        "no": null,
+        "name": "Totodile",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "Premium File"
+      },
+      {
+        "no": null,
+        "name": "Croconaw",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "Premium File"
+      },
+      {
+        "no": null,
+        "name": "Feraligatr",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "Premium File"
+      },
+      {
+        "no": null,
+        "name": "Wooper",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "CoroCoro Comic January 2000 issue insert (December 15, 1999)"
+      }
+    ],
+
+    "2000": [
+      {
+        "no": null,
+        "name": "New Year Present",
+        "type": "SC",
+        "attributes": ["Postcard"],
+        "promotion": "Pokémon Card Fan Club (January 2000)"
+      },
+      {
+        "no": null,
+        "name": "Chikorita",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "World Hobby Fair 2000 commemoration card"
+      },
+      {
+        "no": null,
+        "name": "Cyndaquil",
+        "type": "Fire",
+        "attributes": [],
+        "promotion": "World Hobby Fair 2000 commemoration card"
+      },
+      {
+        "no": null,
+        "name": "Totodile",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "World Hobby Fair 2000 commemoration card"
+      },
+      {
+        "no": null,
+        "name": "Chikorita",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "Champion Road 2000 participation prize"
+      },
+      {
+        "no": null,
+        "name": "Cyndaquil",
+        "type": "Fire",
+        "attributes": [],
+        "promotion": "Champion Road 2000 participation prize"
+      },
+      {
+        "no": null,
+        "name": "Totodile",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "Champion Road 2000 participation prize"
+      },
+      {
+        "no": null,
+        "name": "Berry",
+        "type": "T [PT]",
+        "attributes": [],
+        "promotion": "Champion Road 2000: 3-Man Tournament Corner"
+      },
+      {
+        "no": null,
+        "name": "Miracle Berry",
+        "type": "T [PT]",
+        "attributes": [],
+        "promotion": "Champion Road 2000: 3-Man Tournament Corner"
+      },
+      {
+        "no": null,
+        "name": "Cleffa",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "CoroCoro Comic February 2000 issue insert (January 15, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Jynx",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "How I Became a Pokémon Card Vol. 3 insert (January 22, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Steelix",
+        "type": "Metal",
+        "attributes": [],
+        "promotion": "Pokémon Card Trainers Vol. 5 insert (March 1, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Charizard",
+        "type": "Fire",
+        "attributes": ["English Jumbo"],
+        "promotion": "CoroCoro Comic April 2000 issue insert (March 15, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Eevee",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Pokémon Card Fan Club 500 GET point prize"
+      },
+      {
+        "no": null,
+        "name": "Porygon",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Pokémon Card Fan Club 700 GET point prize"
+      },
+      {
+        "no": null,
+        "name": "Mew",
+        "type": "Psychic",
+        "attributes": ["English"],
+        "promotion": "Gotta Comic May 2000 issue insert (May 1, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Scizor",
+        "type": "Metal",
+        "attributes": [],
+        "promotion": "CoroCoro Comic July 2000 issue insert (June 15, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Dance! Neo Imakuni?",
+        "type": "T",
+        "attributes": [],
+        "promotion": "Can You Name All the Pokémon Neo? CD insert (June 28, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Pikachu",
+        "type": "Lightning",
+        "attributes": ["French"],
+        "promotion": "Gotta Comic August 2000 issue insert (June 30, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Lucky Stadium",
+        "type": "T [St]",
+        "attributes": ["Onix"],
+        "promotion": "World Challenge Summer participation prize (Kyūshū conference)"
+      },
+      {
+        "no": null,
+        "name": "Lucky Stadium",
+        "type": "T [St]",
+        "attributes": ["Lugia"],
+        "promotion": "World Challenge Summer participation prize (Kantō conference)"
+      },
+      {
+        "no": null,
+        "name": "Lucky Stadium",
+        "type": "T [St]",
+        "attributes": ["Ho-Oh"],
+        "promotion": "World Challenge Summer participation prize (Kansai conference)"
+      },
+      {
+        "no": null,
+        "name": "Lucky Stadium",
+        "type": "T [St]",
+        "attributes": ["Gyarados"],
+        "promotion": "World Challenge Summer participation prize (Chūgoku/Shikoku conference)"
+      },
+      {
+        "no": null,
+        "name": "Lucky Stadium",
+        "type": "T [St]",
+        "attributes": ["Zapdos"],
+        "promotion": "World Challenge Summer participation prize (Chūbu conference)"
+      },
+      {
+        "no": null,
+        "name": "Lucky Stadium",
+        "type": "T [St]",
+        "attributes": ["Diglett"],
+        "promotion": "World Challenge Summer participation prize (Tōhoku conference)"
+      },
+      {
+        "no": null,
+        "name": "Lucky Stadium",
+        "type": "T [St]",
+        "attributes": ["Mew"],
+        "promotion": "World Challenge Summer participation prize (Hokushin'etsu conference)"
+      },
+      {
+        "no": null,
+        "name": "Lucky Stadium",
+        "type": "T [St]",
+        "attributes": ["Pikachu"],
+        "promotion": "World Challenge Summer participation prize (Hokkaidō conference)"
+      },
+      {
+        "no": null,
+        "name": "No.1 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "World Challenge Tropical Mega Battle regional first place prize"
+      },
+      {
+        "no": null,
+        "name": "No.2 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "World Challenge Tropical Mega Battle regional second place prize"
+      },
+      {
+        "no": null,
+        "name": "No.3 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "World Challenge Tropical Mega Battle regional third place prize"
+      },
+      {
+        "no": null,
+        "name": "No.1 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "World Challenge Secret Super Battle regional first place prize"
+      },
+      {
+        "no": null,
+        "name": "No.2 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "World Challenge Secret Super Battle regional second place prize"
+      },
+      {
+        "no": null,
+        "name": "No.3 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "World Challenge Secret Super Battle regional third place prize"
+      },
+      {
+        "no": null,
+        "name": "Smeargle",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Pokémon Card Trainers Vol. 7 insert (July 1, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Pikachu & Pichu",
+        "type": "Lightning",
+        "attributes": ["Jumbo"],
+        "promotion": "Bessatsu CoroCoro Comic Special August 2000 issue insert (July 6, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Hitmontop",
+        "type": "Fighting",
+        "attributes": [],
+        "promotion": "Emperor of the Crystal Tower: Entei theatrical release"
+      },
+      {
+        "no": null,
+        "name": "Igglybuff",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Emperor of the Crystal Tower: Entei theatrical release"
+      },
+      {
+        "no": null,
+        "name": "Charizard",
+        "type": "Fire",
+        "attributes": [],
+        "promotion": "Premium File 2"
+      },
+      {
+        "no": null,
+        "name": "Entei",
+        "type": "Fire",
+        "attributes": [],
+        "promotion": "Premium File 2"
+      },
+      {
+        "no": null,
+        "name": "Pichu",
+        "type": "Lightning",
+        "attributes": [],
+        "promotion": "Premium File 2"
+      },
+      {
+        "no": null,
+        "name": "Espeon",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "Premium File 2"
+      },
+      {
+        "no": null,
+        "name": "Unown E",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "Premium File 2"
+      },
+      {
+        "no": null,
+        "name": "Unown N",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "Premium File 2"
+      },
+      {
+        "no": null,
+        "name": "Unown O",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "Premium File 2"
+      },
+      {
+        "no": null,
+        "name": "Umbreon",
+        "type": "Darkness",
+        "attributes": [],
+        "promotion": "Premium File 2"
+      },
+      {
+        "no": null,
+        "name": "Eevee",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Premium File 2"
+      },
+      {
+        "no": null,
+        "name": "Crystal Tower's Entei",
+        "type": "Fire",
+        "attributes": ["Jumbo"],
+        "promotion": "CoroCoro Comic August 2000 issue insert (July 15, 2000)"
+      },
+      {
+        "no": null,
+        "name": "New Century Present",
+        "type": "SC",
+        "attributes": ["Postcard"],
+        "promotion": "Pokémon Card Fan Club (Summer 2000)"
+      },
+      {
+        "no": null,
+        "name": "Marill",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "All Nippon Airlines \"Get in a Jet! 2000\" campaign phase 1 (July 1-August 31, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Meowth",
+        "type": "Colorless",
+        "attributes": ["English"],
+        "promotion": "JR West Pokémon Stamp Rally 2000 prize"
+      },
+      {
+        "no": null,
+        "name": "Mewtwo",
+        "type": "Psychic",
+        "attributes": ["English"],
+        "promotion": "JR East Pokémon Stamp Rally 2000 silver course prize"
+      },
+      {
+        "no": null,
+        "name": "Eevee",
+        "type": "Colorless",
+        "attributes": ["English"],
+        "promotion": "JR East Pokémon Stamp Rally 2000 gold course prize"
+      },
+      {
+        "no": null,
+        "name": "No.1 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "World Challenge Secret Super Battle Best in Japan first place prize"
+      },
+      {
+        "no": null,
+        "name": "No.2 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "World Challenge Secret Super Battle Best in Japan second place prize"
+      },
+      {
+        "no": null,
+        "name": "No.3 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "World Challenge Secret Super Battle Best in Japan third place prize"
+      },
+      {
+        "no": null,
+        "name": "Lucky Stadium",
+        "type": "T [St]",
+        "attributes": ["Bilingual"],
+        "promotion": "Tropical Mega Battle finals participation prize"
+      },
+      {
+        "no": null,
+        "name": "No.1 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "World Challenge Tropical Mega Battle Best in Japan first place prize"
+      },
+      {
+        "no": null,
+        "name": "No.2 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "World Challenge Tropical Mega Battle Best in Japan second place prize"
+      },
+      {
+        "no": null,
+        "name": "No.3 Trainer",
+        "type": "T",
+        "attributes": [],
+        "promotion": "World Challenge Tropical Mega Battle Best in Japan third place prize"
+      },
+      {
+        "no": null,
+        "name": "Sunkern",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "How I Became a Pokémon Card Vol. 4 insert (August 23, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Togepi",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "All Nippon Airlines \"Get in a Jet! 2000\" campaign phase 2 (September 1-October 31, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Unown J",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "Pokémon Card Trainers Vol. 8 insert (September 1, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Unown R",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "CoroCoro Comic November 2000 issue insert (October 15, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Celebi",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "Premium File 3"
+      },
+      {
+        "no": null,
+        "name": "Entei",
+        "type": "Fire",
+        "attributes": [],
+        "promotion": "Premium File 3"
+      },
+      {
+        "no": null,
+        "name": "Suicune",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "Premium File 3"
+      },
+      {
+        "no": null,
+        "name": "Raikou",
+        "type": "Lightning",
+        "attributes": [],
+        "promotion": "Premium File 3"
+      },
+      {
+        "no": null,
+        "name": "Lugia",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "Premium File 3"
+      },
+      {
+        "no": null,
+        "name": "Sudowoodo",
+        "type": "Fighting",
+        "attributes": [],
+        "promotion": "Premium File 3"
+      },
+      {
+        "no": null,
+        "name": "Skarmory",
+        "type": "Metal",
+        "attributes": [],
+        "promotion": "Premium File 3"
+      },
+      {
+        "no": null,
+        "name": "Sneasel",
+        "type": "Darkness",
+        "attributes": [],
+        "promotion": "Premium File 3"
+      },
+      {
+        "no": null,
+        "name": "Ho-Oh",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Premium File 3"
+      },
+      {
+        "no": null,
+        "name": "Misdreavus",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "Pokémon Card Trainers Vol. 9 insert (December 1, 2000)"
+      },
+      {
+        "no": null,
+        "name": "Smoochum",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "CoroCoro Comic January 2001 issue insert (December 15, 2000)"
+      }
+    ],
+
+    "2001": [
+      {
+        "no": null,
+        "name": "Dunsparce",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Pokémon Card Information Vol. 1 insert (January 1, 2001)"
+      },
+      {
+        "no": null,
+        "name": "No.1 Trainer",
+        "type": "No.1",
+        "attributes": [],
+        "promotion": "Neo Spring Road regional first place prize"
+      },
+      {
+        "no": null,
+        "name": "No.2 Trainer",
+        "type": "No.2",
+        "attributes": [],
+        "promotion": "Neo Spring Road regional second place prize"
+      },
+      {
+        "no": null,
+        "name": "No.3 Trainer",
+        "type": "No.3",
+        "attributes": [],
+        "promotion": "Neo Spring Road regional third place prize"
+      },
+      {
+        "no": null,
+        "name": "Dark Ivysaur",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "Pokémon Card Trainers Vol. 10 insert (March 1, 2001)"
+      },
+      {
+        "no": null,
+        "name": "Dark Venusaur",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "Pokémon Card Trainers Vol. 10 insert (March 1, 2001)"
+      },
+      {
+        "no": null,
+        "name": "Team GR's Mewtwo",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "Pokémon Trading Card Game 2: The Invasion of Team GR! insert"
+      },
+      {
+        "no": null,
+        "name": "Lugia",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Pokémon Card GB2: Here Comes Team GR! insert"
+      },
+      {
+        "no": null,
+        "name": "Dark Fearow",
+        "type": "Colorless",
+        "attributes": [],
+        "promotion": "Pokémon Card GB2: Here Comes Team GR! Official Guidebook insert (April 12, 2001)"
+      },
+      {
+        "no": null,
+        "name": "No.1 Trainer",
+        "type": "No.1",
+        "attributes": [],
+        "promotion": "Neo Spring Road Best in Japan first place prize"
+      },
+      {
+        "no": null,
+        "name": "No.2 Trainer",
+        "type": "No.2",
+        "attributes": [],
+        "promotion": "Neo Spring Road Best in Japan second place prize"
+      },
+      {
+        "no": null,
+        "name": "No.3 Trainer",
+        "type": "No.3",
+        "attributes": [],
+        "promotion": "Neo Spring Road Best in Japan third place prize"
+      },
+      {
+        "no": null,
+        "name": "Bellossom",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "Pokémon Card Information Vol. 2 insert (April 1, 2001)"
+      },
+      {
+        "no": null,
+        "name": "Shining Mew",
+        "type": "Psychic",
+        "attributes": [],
+        "promotion": "CoroCoro Comic May 2001 issue insert (April 15, 2001)"
+      },
+      {
+        "no": null,
+        "name": "Shining Magikarp",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "Pokémon Card Fan Club 600 GET point prize"
+      },
+      {
+        "no": null,
+        "name": "Tropical Present",
+        "type": "SC",
+        "attributes": ["Postcard"],
+        "promotion": "Pokémon Card Fan Club (Summer 2001)"
+      },
+      {
+        "no": null,
+        "name": "Pryce's Lapras",
+        "type": "Water",
+        "attributes": [],
+        "promotion": "Pokémon Card Information Vol. 3 insert (July 19, 2001)"
+      },
+      {
+        "no": null,
+        "name": "No.1 Trainer",
+        "type": "No.1",
+        "attributes": [],
+        "promotion": "Neo Summer Road regional first place prize"
+      },
+      {
+        "no": null,
+        "name": "No.2 Trainer",
+        "type": "No.2",
+        "attributes": [],
+        "promotion": "Neo Summer Road regional second place prize"
+      },
+      {
+        "no": null,
+        "name": "No.3 Trainer",
+        "type": "No.3",
+        "attributes": [],
+        "promotion": "Neo Summer Road regional third place prize"
+      },
+      {
+        "no": null,
+        "name": "Hoppip",
+        "type": "Grass",
+        "attributes": [],
+        "promotion": "How I Became a Pokémon Card Vol. 5 insert (July 23, 2001)"
+      },
+      {
+        "no": null,
+        "name": "No.1 Trainer",
+        "type": "No.1",
+        "attributes": [],
+        "promotion": "Neo Summer Road Best in Japan first place prize"
+      },
+      {
+        "no": null,
+        "name": "No.2 Trainer",
+        "type": "No.2",
+        "attributes": [],
+        "promotion": "Neo Summer Road Best in Japan second place prize"
+      },
+      {
+        "no": null,
+        "name": "No.3 Trainer",
+        "type": "No.3",
+        "attributes": [],
+        "promotion": "Neo Summer Road Best in Japan third place prize"
+      },
+      {
+        "no": null,
+        "name": "_____'s Pikachu",
+        "type": "Lightning",
+        "attributes": [],
+        "promotion": "How I Became a Pokémon Card Vol. 6 insert (September 23, 2001)"
+      }
+    ]
+  }
+}

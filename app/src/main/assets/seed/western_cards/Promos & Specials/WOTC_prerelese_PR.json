@@ -1,0 +1,102 @@
+{
+  "setId": "wotc_prerelease_promos",
+  "setName": "WotC Promos — Prerelease",
+  "setCode": "PRERELEASE",
+  "setType": "promo_set",
+  "context": {
+    "definition": "Standalone subset of WotC-era prerelease promo cards. Treated as a separate set in this app.",
+    "displayRule": "Always show Promotion info prominently (these are promos).",
+    "stamp": "PRERELEASE",
+    "numberingRule": "This set uses its own numbering/order (1..n). Original set numbers (e.g., 1/62) are stored as sourceCardRef."
+  },
+  "cards": [
+    {
+      "cardId": "prer-001",
+      "number": "1",
+      "name": "Raichu",
+      "type": "Lightning",
+      "promotion": "Allegedly produced in trial run",
+      "sourceCardRef": { "set": "Base Set", "printedNumber": "14/102" },
+      "releases": [
+        {
+          "variantNo": 1,
+          "releaseId": "prer-001_default",
+          "stamp": "PRERELEASE",
+          "notes": "Trial run prerelease Raichu (legendary/contested item)"
+        }
+      ]
+    },
+    {
+      "cardId": "prer-002",
+      "number": "2",
+      "name": "Clefable",
+      "type": "Colorless",
+      "promotion": "Pokémon League (August 1999)",
+      "sourceCardRef": { "set": "Jungle", "printedNumber": "1/64" },
+      "releases": [
+        {
+          "variantNo": 1,
+          "releaseId": "prer-002_default",
+          "stamp": "PRERELEASE",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "cardId": "prer-003",
+      "number": "3",
+      "name": "Aerodactyl",
+      "type": "Fighting",
+      "promotion": "Pokémon League U.S. (October 1999); Pokémon League Europe (October 1999)",
+      "sourceCardRef": { "set": "Fossil", "printedNumber": "1/62" },
+      "releases": [
+        {
+          "variantNo": 1,
+          "releaseId": "prer-003_starlight_holo",
+          "stamp": "PRERELEASE",
+          "foil": "starlight_holofoil",
+          "notes": "Prerelease Aerodactyl (Starlight foil)"
+        },
+        {
+          "variantNo": 2,
+          "releaseId": "prer-003_cosmos_holo",
+          "stamp": "PRERELEASE",
+          "foil": "cosmos_holofoil",
+          "notes": "Prerelease Aerodactyl (Cosmos foil)"
+        }
+      ]
+    },
+    {
+      "cardId": "prer-004",
+      "number": "4",
+      "name": "Dark Gyarados",
+      "type": "Water",
+      "promotion": "Pokémon League (April 2000)",
+      "sourceCardRef": { "set": "Team Rocket", "printedNumber": "8/82" },
+      "releases": [
+        {
+          "variantNo": 1,
+          "releaseId": "prer-004_default",
+          "stamp": "PRERELEASE",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "cardId": "prer-005",
+      "number": "5",
+      "name": "Misty's Seadra",
+      "type": "Water",
+      "promotion": "Pokémon League (July 2000)",
+      "sourceCardRef": { "set": "Gym Heroes", "printedNumber": "9/132" },
+      "releases": [
+        {
+          "variantNo": 1,
+          "releaseId": "prer-005_default",
+          "stamp": "PRERELEASE",
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

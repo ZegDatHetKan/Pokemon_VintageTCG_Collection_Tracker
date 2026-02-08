@@ -1,0 +1,97 @@
+[
+  { "number": 1, "pokemon": "Pikachu", "type": "standard", "variant_description": null, "languages": ["US","DE"] },
+
+  { "number": 2, "pokemon": "Electabuzz", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES"] },
+  { "number": 2, "pokemon": "Electabuzz", "type": "variant", "variant_description": "no stamp", "languages": ["US","DE","FR","IT","ES"] },
+  { "number": 2, "pokemon": "Electabuzz", "type": "variant", "variant_description": "upside-down stamp", "languages": ["US","DE","FR","IT","ES"] },
+
+  { "number": 3, "pokemon": "Mewtwo", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES","KR"] },
+  { "number": 3, "pokemon": "Mewtwo", "type": "variant", "variant_description": "Japanese cardboard, Japanese VHS", "languages": ["US"] },
+  { "number": 3, "pokemon": "Mewtwo", "type": "variant", "variant_description": "no stamp", "languages": ["US","DE","FR","IT","ES","KR"] },
+  { "number": 3, "pokemon": "Mewtwo", "type": "variant", "variant_description": "upside-down stamp", "languages": ["US","DE","FR","IT","ES","KR"] },
+
+  { "number": 4, "pokemon": "Pikachu", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","NL","ES"] },
+  { "number": 4, "pokemon": "Pikachu", "type": "variant", "variant_description": "glossy, Japanese Gotta Magazine", "languages": ["FR"] },
+  { "number": 4, "pokemon": "Pikachu", "type": "variant", "variant_description": "no stamp", "languages": ["US","DE","FR","IT","NL","ES"] },
+  { "number": 4, "pokemon": "Pikachu", "type": "variant", "variant_description": "upside-down stamp", "languages": ["US","DE","FR","IT","NL","ES"] },
+
+  { "number": 5, "pokemon": "Dragonite", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES"] },
+  { "number": 5, "pokemon": "Dragonite", "type": "variant", "variant_description": "no stamp", "languages": ["US","DE","FR","IT","ES"] },
+  { "number": 5, "pokemon": "Dragonite", "type": "variant", "variant_description": "upside-down stamp", "languages": ["US","DE","FR","IT","ES"] },
+
+  { "number": 6, "pokemon": "Arcanine", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES","PT"] },
+  { "number": 7, "pokemon": "Jigglypuff", "type": "standard", "variant_description": null, "languages": ["US"] },
+
+  { "number": 8, "pokemon": "Mew", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES","PT"] },
+  { "number": 8, "pokemon": "Mew", "type": "variant", "variant_description": "glossy, Japanese Gotta Magazine", "languages": ["US"] },
+
+  { "number": 9, "pokemon": "Mew", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES","PT"] },
+
+  { "number": 10, "pokemon": "Meowth", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 10, "pokemon": "Meowth", "type": "variant", "variant_description": "non-holo, JR Rally", "languages": ["US"] },
+
+  { "number": 11, "pokemon": "Eevee", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 11, "pokemon": "Eevee", "type": "variant", "variant_description": "non-holo, JR Rally", "languages": ["US"] },
+
+  { "number": 12, "pokemon": "Mewtwo", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 13, "pokemon": "Venusaur", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 14, "pokemon": "Mewtwo", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES"] },
+
+  { "number": 15, "pokemon": "Cool Porygon", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 16, "pokemon": "Computer Error", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 17, "pokemon": "Dark Persian", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 18, "pokemon": "Team Rocket’s Meowth", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 19, "pokemon": "Sabrina’s Abra", "type": "standard", "variant_description": null, "languages": ["US"] },
+
+  { "number": 20, "pokemon": "Psyduck", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES","PT"] },
+  { "number": 21, "pokemon": "Moltres", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES","PT"] },
+  { "number": 22, "pokemon": "Articuno", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES","PT"] },
+  { "number": 23, "pokemon": "Zapdos", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES","PT"] },
+
+  { "number": 24, "pokemon": "_____'s Pikachu", "type": "standard", "variant_description": null, "languages": ["US","DE","IT"] },
+  { "number": 24, "pokemon": "_____'s Pikachu", "type": "variant", "variant_description": "25th Anniversary Celebrations", "languages": ["US","DE","FR","IT","ES","PT"] },
+
+  { "number": 25, "pokemon": "Flying Pikachu", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES"] },
+  { "number": 25, "pokemon": "Flug-Pikachu", "type": "variant", "variant_description": "German name variant", "languages": ["DE"] },
+
+  { "number": 26, "pokemon": "Pikachu", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES"] },
+  { "number": 27, "pokemon": "Pikachu", "type": "standard", "variant_description": null, "languages": ["US","IT"] },
+
+  { "number": 28, "pokemon": "Surfing Pikachu", "type": "variant", "variant_description": "©1999–2001", "languages": ["US","FR","IT","ES"] },
+  { "number": 28, "pokemon": "Surfing Pikachu", "type": "variant", "variant_description": "©1999–2000", "languages": ["FR"] },
+  { "number": 28, "pokemon": "Surf-Pikachu", "type": "variant", "variant_description": "German name variant", "languages": ["DE"] },
+
+  { "number": 29, "pokemon": "Marill", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES","PT"] },
+  { "number": 30, "pokemon": "Togepi", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES"] },
+  { "number": 31, "pokemon": "Cleffa", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES"] },
+  { "number": 32, "pokemon": "Smeargle", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES"] },
+  { "number": 33, "pokemon": "Scizor", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES"] },
+
+  { "number": 34, "pokemon": "Entei", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 34, "pokemon": "Pichu", "type": "variant", "variant_description": "same number variant", "languages": ["US","DE","FR","IT","ES"] },
+
+  { "number": 36, "pokemon": "Igglybuff", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES"] },
+  { "number": 37, "pokemon": "Hitmontop", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES"] },
+  { "number": 38, "pokemon": "Unown J", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT"] },
+  { "number": 39, "pokemon": "Misdreavus", "type": "standard", "variant_description": null, "languages": ["US","DE","FR","IT","ES"] },
+
+  { "number": 40, "pokemon": "Pokémon Center", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 41, "pokemon": "Lucky Stadium", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 42, "pokemon": "Pokemon Tower", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 43, "pokemon": "Machamp", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 44, "pokemon": "Magmar", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 45, "pokemon": "Scyther", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 46, "pokemon": "Electabuzz", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 47, "pokemon": "Mew", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 48, "pokemon": "Articuno", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 49, "pokemon": "Snorlax", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 50, "pokemon": "Celebi", "type": "standard", "variant_description": null, "languages": ["US"] },
+
+  { "number": 51, "pokemon": "Rapidash", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 51, "pokemon": "Rapidash", "type": "variant", "variant_description": "Pokémon Center NY", "languages": ["US"] },
+
+  { "number": 52, "pokemon": "Ho-oh", "type": "standard", "variant_description": null, "languages": ["US"] },
+  { "number": 52, "pokemon": "Ho-oh", "type": "variant", "variant_description": "Pokémon Center NY", "languages": ["US"] },
+
+  { "number": 53, "pokemon": "Suicune", "type": "standard", "variant_description": null, "languages": ["US"] }
+]

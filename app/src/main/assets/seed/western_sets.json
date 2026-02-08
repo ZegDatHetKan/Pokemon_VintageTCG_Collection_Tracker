@@ -1,0 +1,101 @@
+[
+  {
+    "setId": "base1",
+    "name": "Base Set",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 102,
+    "sortOrder": 1,
+    "cardsFile": "base1.json"
+  },
+  {
+    "setId": "jungle",
+    "name": "Jungle",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 64,
+    "sortOrder": 2,
+    "cardsFile": "jungle.json"
+  },
+  {
+    "setId": "fossil",
+    "name": "Fossil",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 62,
+    "sortOrder": 3,
+    "cardsFile": "fossil.json"
+  },
+  {
+    "setId": "base5",
+    "name": "Team Rocket",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 83,
+    "sortOrder": 4,
+    "cardsFile": "base5.json"
+  },
+  {
+    "setId": "base2",
+    "name": "Base Set 2",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 130,
+    "sortOrder": 5,
+    "cardsFile": "base2.json"
+  },
+  {
+    "setId": "gym1",
+    "name": "Gym Heroes",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 132,
+    "sortOrder": 6,
+    "cardsFile": "gym1.json"
+  },
+  {
+    "setId": "gym2",
+    "name": "Gym Challenge",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 132,
+    "sortOrder": 7,
+    "cardsFile": "gym2.json"
+  },
+  {
+    "setId": "neo1",
+    "name": "Neo Genesis",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 111,
+    "sortOrder": 8,
+    "cardsFile": "neo1.json"
+  },
+  {
+    "setId": "neo2",
+    "name": "Neo Discovery",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 75,
+    "sortOrder": 9,
+    "cardsFile": "neo2.json"
+  },
+  {
+    "setId": "neo3",
+    "name": "Neo Revelation",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 66,
+    "sortOrder": 10,
+    "cardsFile": "neo3.json"
+  },
+  {
+    "setId": "neo4",
+    "name": "Neo Destiny",
+    "logoUrl": null,
+    "symbolUrl": null,
+    "totalCards": 113,
+    "sortOrder": 11,
+    "cardsFile": "neo4.json"
+  }
+]

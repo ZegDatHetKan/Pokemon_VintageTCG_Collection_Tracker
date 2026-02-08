@@ -1,0 +1,171 @@
+{
+  "set_id": "jp_southern_islands",
+  "set_name": "Southern Islands",
+  "region": "JP",
+  "year": 2001,
+  "type": "special_set",
+  "cards": [
+    {
+      "id": "jp_si_vileplume",
+      "name": "Vileplume",
+      "pokemon_id": 45,
+      "type": ["Grass"],
+      "rarity": "Special",
+      "image": "vileplume.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_lickitung",
+      "name": "Lickitung",
+      "pokemon_id": 108,
+      "type": ["Colorless"],
+      "rarity": "Special",
+      "image": "lickitung.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_primeape",
+      "name": "Primeape",
+      "pokemon_id": 57,
+      "type": ["Fighting"],
+      "rarity": "Special",
+      "image": "primeape.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_exeggutor",
+      "name": "Exeggutor",
+      "pokemon_id": 103,
+      "type": ["Grass"],
+      "rarity": "Special",
+      "image": "exeggutor.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_slowking",
+      "name": "Slowking",
+      "pokemon_id": 199,
+      "type": ["Psychic"],
+      "rarity": "Special",
+      "image": "slowking.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_wartortle",
+      "name": "Wartortle",
+      "pokemon_id": 8,
+      "type": ["Water"],
+      "rarity": "Special",
+      "image": "wartortle.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_tentacruel",
+      "name": "Tentacruel",
+      "pokemon_id": 73,
+      "type": ["Water"],
+      "rarity": "Special",
+      "image": "tentacruel.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_marill",
+      "name": "Marill",
+      "pokemon_id": 183,
+      "type": ["Water"],
+      "rarity": "Special",
+      "image": "marill.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_lapras",
+      "name": "Lapras",
+      "pokemon_id": 131,
+      "type": ["Water"],
+      "rarity": "Special",
+      "image": "lapras.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_mew",
+      "name": "Mew",
+      "pokemon_id": 151,
+      "type": ["Psychic"],
+      "rarity": "Special",
+      "image": "mew.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_pidgeot",
+      "name": "Pidgeot",
+      "pokemon_id": 18,
+      "type": ["Colorless"],
+      "rarity": "Special",
+      "image": "pidgeot.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_onix",
+      "name": "Onix",
+      "pokemon_id": 95,
+      "type": ["Fighting"],
+      "rarity": "Special",
+      "image": "onix.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_togepi",
+      "name": "Togepi",
+      "pokemon_id": 175,
+      "type": ["Colorless"],
+      "rarity": "Special",
+      "image": "togepi.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_ivysaur",
+      "name": "Ivysaur",
+      "pokemon_id": 2,
+      "type": ["Grass"],
+      "rarity": "Special",
+      "image": "ivysaur.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_raticate",
+      "name": "Raticate",
+      "pokemon_id": 20,
+      "type": ["Colorless"],
+      "rarity": "Special",
+      "image": "raticate.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_ledyba",
+      "name": "Ledyba",
+      "pokemon_id": 165,
+      "type": ["Grass"],
+      "rarity": "Special",
+      "image": "ledyba.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_jigglypuff",
+      "name": "Jigglypuff",
+      "pokemon_id": 39,
+      "type": ["Colorless"],
+      "rarity": "Special",
+      "image": "jigglypuff.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    },
+    {
+      "id": "jp_si_butterfree",
+      "name": "Butterfree",
+      "pokemon_id": 12,
+      "type": ["Grass"],
+      "rarity": "Special",
+      "image": "butterfree.jpg",
+      "lore": "A Pokémon from the Southern Islands set, known for its relaxed tropical atmosphere."
+    }
+  ]
+}

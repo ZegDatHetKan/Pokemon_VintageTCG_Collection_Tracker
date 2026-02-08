@@ -1,0 +1,31 @@
+{
+  "setId": "southern_islands",
+  "setName": "Southern Islands",
+  "setCode": "SI",
+  "setType": "promo_set",
+  "context": {
+    "definition": "Southern Islands is treated as a promo/special set in this app.",
+    "displayRule": "Use set-style numbering (1/18..18/18) and show it prominently.",
+    "numberingRule": "This set uses its own printed numbering 1/18..18/18."
+  },
+  "cards": [
+    { "cardId": "si-01", "number": "1/18", "name": "Mew", "type": "Psychic", "promotion": null },
+    { "cardId": "si-02", "number": "2/18", "name": "Pidgeot", "type": "Colorless", "promotion": null },
+    { "cardId": "si-03", "number": "3/18", "name": "Onix", "type": "Fighting", "promotion": null },
+    { "cardId": "si-04", "number": "4/18", "name": "Togepi", "type": "Colorless", "promotion": null },
+    { "cardId": "si-05", "number": "5/18", "name": "Ivysaur", "type": "Grass", "promotion": null },
+    { "cardId": "si-06", "number": "6/18", "name": "Raticate", "type": "Colorless", "promotion": null },
+    { "cardId": "si-07", "number": "7/18", "name": "Ledyba", "type": "Grass", "promotion": null },
+    { "cardId": "si-08", "number": "8/18", "name": "Jigglypuff", "type": "Colorless", "promotion": null },
+    { "cardId": "si-09", "number": "9/18", "name": "Butterfree", "type": "Grass", "promotion": null },
+    { "cardId": "si-10", "number": "10/18", "name": "Tentacruel", "type": "Water", "promotion": null },
+    { "cardId": "si-11", "number": "11/18", "name": "Marill", "type": "Water", "promotion": null },
+    { "cardId": "si-12", "number": "12/18", "name": "Lapras", "type": "Water", "promotion": null },
+    { "cardId": "si-13", "number": "13/18", "name": "Exeggutor", "type": "Grass", "promotion": null },
+    { "cardId": "si-14", "number": "14/18", "name": "Slowking", "type": "Psychic", "promotion": null },
+    { "cardId": "si-15", "number": "15/18", "name": "Wartortle", "type": "Water", "promotion": null },
+    { "cardId": "si-16", "number": "16/18", "name": "Lickitung", "type": "Colorless", "promotion": null },
+    { "cardId": "si-17", "number": "17/18", "name": "Vileplume", "type": "Grass", "promotion": null },
+    { "cardId": "si-18", "number": "18/18", "name": "Primeape", "type": "Fighting", "promotion": null }
+  ]
+}

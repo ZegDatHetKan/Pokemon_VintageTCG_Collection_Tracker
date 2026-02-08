@@ -1,0 +1,85 @@
+{
+  "setId": "pikachu_world_collection",
+  "setName": "Pikachu World Collection",
+  "setCode": "PWC",
+  "setType": "promo_set",
+  "context": {
+    "definition": "Pikachu World Collection is a special Wizards-era promo set composed of Pikachu cards printed in multiple world languages. Treated as a standalone promo set in this app.",
+    "displayRule": "Language must be displayed prominently on the card view.",
+    "numberingRule": "This set uses its own internal numbering/order. Original Wizards promo numbers or printed set numbers are stored as source references."
+  },
+  "cards": [
+    {
+      "cardId": "pwc-01",
+      "number": "1",
+      "name": "_____'s Pikachu",
+      "type": "Lightning",
+      "language": "English",
+      "sourcePromoRef": "Wizards 24"
+    },
+    {
+      "cardId": "pwc-02",
+      "number": "2",
+      "name": "Flying Pikachu",
+      "type": "Lightning",
+      "language": "German",
+      "sourcePromoRef": "Wizards 25"
+    },
+    {
+      "cardId": "pwc-03",
+      "number": "3",
+      "name": "Pikachu",
+      "type": "Lightning",
+      "language": "Portuguese",
+      "sourcePromoRef": "Wizards 1"
+    },
+    {
+      "cardId": "pwc-04",
+      "number": "4",
+      "name": "Pikachu",
+      "type": "Lightning",
+      "language": "Spanish",
+      "sourcePromoRef": "Wizards 26"
+    },
+    {
+      "cardId": "pwc-05",
+      "number": "5",
+      "name": "Pikachu",
+      "type": "Lightning",
+      "language": "Chinese",
+      "sourceCardRef": "60/64"
+    },
+    {
+      "cardId": "pwc-06",
+      "number": "6",
+      "name": "Pikachu",
+      "type": "Lightning",
+      "language": "Dutch",
+      "sourcePromoRef": "Wizards 4"
+    },
+    {
+      "cardId": "pwc-07",
+      "number": "7",
+      "name": "Pikachu",
+      "type": "Lightning",
+      "language": "Italian",
+      "sourcePromoRef": "Wizards 27"
+    },
+    {
+      "cardId": "pwc-08",
+      "number": "8",
+      "name": "Surfing Pikachu",
+      "type": "Lightning",
+      "language": "French",
+      "sourcePromoRef": "Wizards 28"
+    },
+    {
+      "cardId": "pwc-09",
+      "number": "9",
+      "name": "Pikachu",
+      "type": "Lightning",
+      "language": "Korean",
+      "sourceCardRef": "58/102"
+    }
+  ]
+}
