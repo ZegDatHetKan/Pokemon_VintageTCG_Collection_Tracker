@@ -22,6 +22,32 @@ An Android app for tracking and managing vintage Pokemon card collections from t
 - **CSV Export** - Export your collection data
 - **Nerd Mode** - Toggle between simple and detailed collection views
 
+## 🧭 Roadmap / TODO
+
+The project is actively developed. The following items are planned and tracked publicly
+as a reminder for contributors and maintainers.
+
+### High priority
+- [ ] **Finalize Japanese Unnumbered Promos**
+  - Review completeness of 1996–1999 unnumbered promos
+  - Verify descriptions, variants, and image mapping
+
+- [ ] **Include Variants & Errors section / Finalize Nerd Mode**
+  - Add a dedicated section for card variants, print errors, and known anomalies
+  - Expose advanced metadata through *Nerd Mode* (clearly marked as experimental)
+
+- [ ] **Promotional Inserts**
+  - Add promotional inserts (flyers, magazine inserts, special distributions)
+  - Define clear separation between cards and non-card promotional material
+
+### Medium priority
+- [ ] Improve filtering and sorting in Trade / Collection views
+- [ ] Polish UI for smoother experience
+- [ ] check for better quality images OR use API to fetch highquality and use offline database as a fallback?
+
+
+
+
 ## Tech Stack
 
 - **Language:** Kotlin
